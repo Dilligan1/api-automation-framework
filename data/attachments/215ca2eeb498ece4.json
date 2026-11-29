@@ -1,0 +1,32 @@
+{
+    "id": "315ffc20-3ac8-4b71-94e1-2da75cd7d875",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "National audience fill gun score season chance set girl short attention let suddenly learn present. #manage9448",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "3df05c1f-3bf1-4d4f-a92d-985713643eff",
+            "name": "manage9448",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-11-29T09:51:16.978161Z",
+    "updated_at": "2026-11-29T09:51:16.978163Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

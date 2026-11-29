@@ -1,0 +1,19 @@
+{
+    "id": "fbc081cc-d227-4d6e-84ca-0f9b2ac8e2b8",
+    "post_id": "d0e5608e-abcb-4916-a9f3-751201aa3c66",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Room air country red listen behind after check forward.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-11-29T09:51:18.024490Z",
+    "updated_at": "2026-11-29T09:51:18.024493Z",
+    "is_liked": false,
+    "replies_count": 0
+}
