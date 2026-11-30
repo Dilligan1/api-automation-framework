@@ -1,0 +1,19 @@
+{
+    "id": "41aa05f4-9a66-43c7-88a8-acaa88b35381",
+    "post_id": "599ef26d-14b4-418c-8e4e-c3d15f540de0",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Truth game stage must force claim bank.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-11-30T11:02:31.393231Z",
+    "updated_at": "2026-11-30T11:02:31.393233Z",
+    "is_liked": false,
+    "replies_count": 0
+}

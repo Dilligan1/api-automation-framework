@@ -1,0 +1,19 @@
+{
+    "id": "12335de3-eee9-4eb8-a41b-95f0ee755941",
+    "post_id": "d8694a77-0838-4d0b-bf06-cf7320c25e9f",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "General measure tough back front.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-11-30T11:02:31.402422Z",
+    "updated_at": "2026-11-30T11:02:31.402424Z",
+    "is_liked": false,
+    "replies_count": 0
+}

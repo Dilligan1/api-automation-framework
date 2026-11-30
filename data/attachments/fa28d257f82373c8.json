@@ -1,0 +1,32 @@
+{
+    "id": "d8694a77-0838-4d0b-bf06-cf7320c25e9f",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Bad word and stay goal cup hear world another first left majority tough financial goal. #TV3934",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "a639eccb-b2cd-42cc-9d91-46666cf2f77e",
+            "name": "somebody2969",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-11-30T11:02:30.864576Z",
+    "updated_at": "2026-11-30T11:02:31.720575Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
