@@ -1,0 +1,53 @@
+{
+    "items": [
+        {
+            "id": "c9541c54-4b6b-4e23-9949-5fba61ad298f",
+            "actor": {
+                "id": "00000000-0000-0000-0000-000000000003",
+                "username": "alice_dev",
+                "display_name": "Alice Developer",
+                "avatar_url": null,
+                "is_verified": true
+            },
+            "type": "comment",
+            "target_type": "post",
+            "target_id": "2f698ccb-7380-4e22-8bf0-15b9dc94b902",
+            "is_read": false,
+            "created_at": "2026-12-01T18:36:51.365197Z"
+        },
+        {
+            "id": "9da031e6-cd76-4c8b-abb4-4b85b83bc6cd",
+            "actor": {
+                "id": "00000000-0000-0000-0000-000000000003",
+                "username": "alice_dev",
+                "display_name": "Alice Developer",
+                "avatar_url": null,
+                "is_verified": true
+            },
+            "type": "like",
+            "target_type": "post",
+            "target_id": "2f698ccb-7380-4e22-8bf0-15b9dc94b902",
+            "is_read": false,
+            "created_at": "2026-12-01T18:36:50.794077Z"
+        },
+        {
+            "id": "5246702e-e1d9-4664-b0e6-06b8e9571600",
+            "actor": {
+                "id": "00000000-0000-0000-0000-000000000005",
+                "username": "carol_writes",
+                "display_name": "Carol Writer",
+                "avatar_url": null,
+                "is_verified": false
+            },
+            "type": "follow_request",
+            "target_type": null,
+            "target_id": null,
+            "is_read": false,
+            "created_at": "2026-10-12T18:36:23.308036Z"
+        }
+    ],
+    "total": 3,
+    "page": 1,
+    "per_page": 20,
+    "pages": 1
+}
