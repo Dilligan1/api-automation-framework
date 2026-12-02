@@ -1,0 +1,12 @@
+{
+    "id": "8a031df0-0b25-4475-8d76-0214bb2f47b4",
+    "user": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "reaction": "love",
+    "created_at": "2026-12-02T23:52:12.053807Z"
+}
