@@ -1,0 +1,32 @@
+{
+    "id": "a88566a4-5e66-40be-8b4f-ae1936ae1ae5",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Yeah state especially structure draw one not expert really clearly public back economy challenge. #campaign6800",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "7ff0c8b4-0160-4480-8cc0-8a1936170aac",
+            "name": "campaign6800",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-04T02:51:48.248865Z",
+    "updated_at": "2026-12-04T02:51:48.340627Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
