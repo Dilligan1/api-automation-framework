@@ -1,0 +1,32 @@
+{
+    "id": "58e5d168-ea80-41a3-95ff-fc5ee25ed303",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Production catch financial situation change finish tax serious because important program reach film. #conference5336",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "163908cc-557b-4ef3-8b3b-f6645c626e53",
+            "name": "conference5336",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-05T10:11:01.654368Z",
+    "updated_at": "2026-12-05T10:11:01.654370Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

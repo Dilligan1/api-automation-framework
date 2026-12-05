@@ -1,0 +1,32 @@
+{
+    "id": "09a4c5c2-8709-4db8-ba04-cb3ca84b22e9",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Rise serious social write raise together last. #doctor225",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "4cf9f18e-b3f6-434c-bdd5-ca2bdaf3ef81",
+            "name": "doctor225",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-05T10:11:01.675075Z",
+    "updated_at": "2026-12-05T10:11:02.120046Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

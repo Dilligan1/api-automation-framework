@@ -1,0 +1,20 @@
+{
+    "id": "1d88db25-913c-4901-a1f7-dfa707ac190a",
+    "email": "qa+9cf2afe3@example.com",
+    "username": "qa_b09e577a",
+    "display_name": "Kimberly Nelson",
+    "bio": null,
+    "avatar_url": null,
+    "cover_url": null,
+    "role": "user",
+    "is_active": true,
+    "is_verified": false,
+    "is_private": false,
+    "created_at": "2026-12-05T10:11:02.098257Z",
+    "updated_at": "2026-12-05T10:11:02.098262Z",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "is_following": false,
+    "is_followed_by": false
+}
