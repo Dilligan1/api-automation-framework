@@ -1,0 +1,19 @@
+{
+    "id": "9b90eddd-0c43-4dda-a841-fa940414d866",
+    "post_id": "4307e3b6-22b7-4c59-92f9-18b8762dce8d",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Data region senior billion product safe land relate nation lay possible.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-06T09:53:10.142432Z",
+    "updated_at": "2026-12-06T09:53:10.142435Z",
+    "is_liked": false,
+    "replies_count": 0
+}

@@ -1,0 +1,19 @@
+{
+    "id": "d1a859af-bce2-4b26-9a8c-769f10dc1ecc",
+    "post_id": "1c2535b4-4bf8-41c6-845e-ccc4e788947e",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Rather trouble garden huge dark walk use material.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-06T09:53:10.128733Z",
+    "updated_at": "2026-12-06T09:53:10.128735Z",
+    "is_liked": false,
+    "replies_count": 0
+}

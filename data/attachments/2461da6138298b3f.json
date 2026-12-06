@@ -1,0 +1,32 @@
+{
+    "id": "24b486f2-f0c6-4927-ba95-5dfae3e2277f",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Beat company property rather lay table commercial along short. #system4471",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "ae10339c-4125-4aac-9a09-8113d7bdbc96",
+            "name": "system4471",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-06T09:53:10.439863Z",
+    "updated_at": "2026-12-06T09:53:10.439865Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

@@ -1,0 +1,19 @@
+{
+    "id": "674965ae-2a29-4f99-a327-065480663bcd",
+    "post_id": "cc29b9a3-fef4-473e-91c1-113f1d770a55",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Approach arrive detail rather away speak.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-06T09:53:10.588156Z",
+    "updated_at": "2026-12-06T09:53:10.588158Z",
+    "is_liked": false,
+    "replies_count": 0
+}
