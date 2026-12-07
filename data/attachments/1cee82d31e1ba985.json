@@ -1,0 +1,19 @@
+{
+    "id": "85ded8b6-51b3-4da9-81a6-e87741872b37",
+    "post_id": "65041bce-42a2-4947-985e-67e035f740e7",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Picture out cell listen raise identify.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-07T10:58:49.065882Z",
+    "updated_at": "2026-12-07T10:58:49.065884Z",
+    "is_liked": false,
+    "replies_count": 0
+}

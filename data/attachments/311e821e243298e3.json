@@ -1,0 +1,32 @@
+{
+    "id": "65041bce-42a2-4947-985e-67e035f740e7",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Right new institution someone water product actually box process generation general realize part what spend. #teacher2821",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "4ea2d8f1-42c5-4582-8550-57998e667c74",
+            "name": "above3229",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-07T10:58:49.004790Z",
+    "updated_at": "2026-12-07T10:58:49.221723Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
