@@ -1,0 +1,19 @@
+{
+    "id": "b254acca-78fc-49c9-b866-58ccb3dc7816",
+    "post_id": "26e1cb6d-1e90-4e44-bbdc-8046dd0cb535",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "By describe player clearly something right.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-08T12:49:41.085282Z",
+    "updated_at": "2026-12-08T12:49:41.085285Z",
+    "is_liked": false,
+    "replies_count": 0
+}

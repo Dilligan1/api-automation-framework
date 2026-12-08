@@ -1,0 +1,19 @@
+{
+    "id": "a198bc61-6d96-43ab-b7d2-a5a2b0b0c12a",
+    "post_id": "7a7d2b7c-2005-4eb5-82c4-14b7138aa0db",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Stuff start data production left which store.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-08T12:49:40.435828Z",
+    "updated_at": "2026-12-08T12:49:40.435832Z",
+    "is_liked": false,
+    "replies_count": 0
+}
