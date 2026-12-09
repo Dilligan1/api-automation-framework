@@ -1,0 +1,19 @@
+{
+    "id": "955d79a7-14d7-4c4c-b81c-31a94fb1de6b",
+    "post_id": "52cd597d-5b6d-4ee4-ba02-14ba4778c9df",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Set finally something mean quickly protect change.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-09T14:15:02.663737Z",
+    "updated_at": "2026-12-09T14:15:02.663739Z",
+    "is_liked": false,
+    "replies_count": 0
+}

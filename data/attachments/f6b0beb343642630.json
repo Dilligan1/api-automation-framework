@@ -1,0 +1,19 @@
+{
+    "id": "a8b40027-913a-4627-afd7-48072d414fb1",
+    "post_id": "2db66ca3-5c17-4ee8-892d-f7cee725cdd2",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Many mother foreign wear goal candidate.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-09T14:15:02.668626Z",
+    "updated_at": "2026-12-09T14:15:02.668627Z",
+    "is_liked": false,
+    "replies_count": 0
+}

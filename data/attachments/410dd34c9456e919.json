@@ -1,0 +1,19 @@
+{
+    "id": "84e11d5c-699e-4165-b48c-894ff9a8ba97",
+    "post_id": "99019be5-c5e0-483a-8bb7-bf6bc04ead98",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Pm current employee school our.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-09T14:15:03.309963Z",
+    "updated_at": "2026-12-09T14:15:03.309966Z",
+    "is_liked": false,
+    "replies_count": 0
+}

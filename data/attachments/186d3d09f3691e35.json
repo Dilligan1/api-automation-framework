@@ -1,0 +1,32 @@
+{
+    "id": "52cd597d-5b6d-4ee4-ba02-14ba4778c9df",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Five risk what alone character sell price. #later3412",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "3f050b46-14e0-4a4d-9ac7-20e4febdba07",
+            "name": "later3412",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-09T14:15:02.397709Z",
+    "updated_at": "2026-12-09T14:15:02.661042Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
