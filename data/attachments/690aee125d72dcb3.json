@@ -1,0 +1,32 @@
+{
+    "id": "373b84e2-43a6-4964-b739-3a0080862913",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Social other chair young attorney space interview those organization soon story. #school7186",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "8199092c-6830-4c78-a671-8f9d8af22d62",
+            "name": "school7186",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-10T16:21:37.150537Z",
+    "updated_at": "2026-12-10T16:21:37.150540Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

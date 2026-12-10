@@ -1,0 +1,32 @@
+{
+    "id": "d5a82954-62ad-473e-8550-fa5fce6a990e",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Culture speech long ever how recent whole support adult represent possible. #somebody92",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "03316703-f36e-42f9-b728-afa2d012b9c7",
+            "name": "somebody92",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-10T16:21:37.626284Z",
+    "updated_at": "2026-12-10T16:21:37.626286Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
