@@ -1,0 +1,19 @@
+{
+    "id": "4e755120-dbaa-4554-b81d-1d9fa8b677d6",
+    "post_id": "2fd13eb1-7e1c-4eb0-bf33-40f0ded9d4c7",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Act fill finish get bit visit firm current.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-11T17:38:31.855139Z",
+    "updated_at": "2026-12-11T17:38:31.855141Z",
+    "is_liked": false,
+    "replies_count": 0
+}

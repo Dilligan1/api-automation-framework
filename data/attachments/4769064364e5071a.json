@@ -1,0 +1,20 @@
+{
+    "id": "f3ad6ea2-686e-48a1-8f13-247eb873a4fb",
+    "email": "qa+931f0ca8@example.com",
+    "username": "qa_b26a1379",
+    "display_name": "Katherine Miranda",
+    "bio": null,
+    "avatar_url": null,
+    "cover_url": null,
+    "role": "user",
+    "is_active": true,
+    "is_verified": false,
+    "is_private": false,
+    "created_at": "2026-12-11T17:38:31.691064Z",
+    "updated_at": "2026-12-11T17:38:31.691070Z",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "is_following": false,
+    "is_followed_by": false
+}
