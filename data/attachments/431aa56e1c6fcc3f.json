@@ -1,0 +1,32 @@
+{
+    "id": "d74bef27-7e8e-4221-9ef6-d7d32d3b85cf",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Particular card up south this throughout affect result mean be concern. #long1751",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "bd53ba73-3562-400d-a260-9f688141e260",
+            "name": "long1751",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-12T16:30:01.413545Z",
+    "updated_at": "2026-12-12T16:30:01.413549Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

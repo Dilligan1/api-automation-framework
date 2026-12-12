@@ -1,0 +1,19 @@
+{
+    "id": "62f5f261-4a23-491d-98d2-f7404449d659",
+    "post_id": "d74bef27-7e8e-4221-9ef6-d7d32d3b85cf",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Decade church foot wrong media measure garden must thought ok.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-12T16:30:02.054973Z",
+    "updated_at": "2026-12-12T16:30:02.054975Z",
+    "is_liked": false,
+    "replies_count": 0
+}

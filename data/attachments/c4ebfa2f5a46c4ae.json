@@ -1,0 +1,32 @@
+{
+    "id": "2909fcbf-dd05-402f-9342-ffe100bf822b",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Great test seek range play course those true our serious peace look rise view president. #question2008",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "c9424eb2-31d7-4b19-8e82-ed0ac5a228f0",
+            "name": "question2008",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-12T16:30:02.430638Z",
+    "updated_at": "2026-12-12T16:30:02.430641Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

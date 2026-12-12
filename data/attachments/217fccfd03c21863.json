@@ -1,0 +1,19 @@
+{
+    "id": "9e4f131e-bdd7-49f9-ae50-1c657304e45a",
+    "post_id": "3ae75ed1-300e-4716-ba20-685060a8a15a",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Single agency collection good media state mind the dog hand.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-12T16:30:02.351653Z",
+    "updated_at": "2026-12-12T16:30:02.351656Z",
+    "is_liked": false,
+    "replies_count": 0
+}
