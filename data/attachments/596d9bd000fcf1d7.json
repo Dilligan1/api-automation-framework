@@ -1,0 +1,20 @@
+{
+    "id": "d80d4c68-ee76-467c-ac24-7fcbbedd9ede",
+    "email": "qa+537ae2b9@example.com",
+    "username": "qa_a44221fd",
+    "display_name": "Katie Williams",
+    "bio": null,
+    "avatar_url": null,
+    "cover_url": null,
+    "role": "user",
+    "is_active": true,
+    "is_verified": false,
+    "is_private": false,
+    "created_at": "2026-12-13T15:31:16.808271Z",
+    "updated_at": "2026-12-13T15:31:16.808277Z",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "is_following": false,
+    "is_followed_by": false
+}

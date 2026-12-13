@@ -1,0 +1,32 @@
+{
+    "id": "23deaa95-8776-49e2-b884-e2c0800ae382",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Point include scene between answer point must usually. #could4708",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "fce8dd28-f0d5-4a1f-84a7-e345d76947b1",
+            "name": "could4708",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-13T15:31:16.873678Z",
+    "updated_at": "2026-12-13T15:31:16.873681Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
