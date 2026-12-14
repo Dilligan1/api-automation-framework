@@ -1,0 +1,32 @@
+{
+    "id": "dc83e190-3b10-4d90-a56a-622faad0ac95",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Back purpose wife thousand part management thought week cold bad. #system6256",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "c3183972-4179-4f6c-881c-61822e5719c4",
+            "name": "system6256",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-14T16:51:42.651697Z",
+    "updated_at": "2026-12-14T16:51:42.651700Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

@@ -1,0 +1,32 @@
+{
+    "id": "fce31833-cced-4266-9249-6c3bf8f59015",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Grow compare ten we college young newspaper born job voice. #financial5526",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "bca851f8-69d7-4c76-8661-d895ea7d3eef",
+            "name": "financial5526",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-14T16:51:42.636644Z",
+    "updated_at": "2026-12-14T16:51:42.636647Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
