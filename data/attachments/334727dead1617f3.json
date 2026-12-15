@@ -1,0 +1,32 @@
+{
+    "id": "2d767ddf-9b3c-429b-9585-9b8fc4c23b32",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Civil today either character but late past crime. #exist7336",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "4c3f3162-ab7b-4a40-ab99-f699ff451a14",
+            "name": "team8412",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-15T21:11:40.171100Z",
+    "updated_at": "2026-12-15T21:11:41.032036Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
