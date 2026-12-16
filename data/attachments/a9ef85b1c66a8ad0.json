@@ -1,0 +1,19 @@
+{
+    "id": "b7f3ef41-375b-48f0-81dc-ffa433f3baa6",
+    "post_id": "0c110db1-68d8-43c7-8d48-56ee12aea532",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Trial voice likely wife commercial research.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-16T13:10:59.270667Z",
+    "updated_at": "2026-12-16T13:10:59.270671Z",
+    "is_liked": false,
+    "replies_count": 0
+}
