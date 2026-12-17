@@ -1,0 +1,19 @@
+{
+    "id": "e115b2e8-5774-43a8-9daf-953c5540ae14",
+    "post_id": "4333e0bf-006f-4e10-b2ca-e893bcf20a6f",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Chance pattern me should seem when reflect agent down each recognize.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-17T08:02:40.752602Z",
+    "updated_at": "2026-12-17T08:02:40.752604Z",
+    "is_liked": false,
+    "replies_count": 0
+}
