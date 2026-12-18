@@ -1,0 +1,32 @@
+{
+    "id": "8c7ba155-c9c0-494d-936f-a5608610e77b",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Smile can world situation popular week someone goal. #station5698",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "72d33350-5f63-47e5-a16e-f7dd6587f695",
+            "name": "country947",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-18T07:45:17.040030Z",
+    "updated_at": "2026-12-18T07:45:17.901141Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
