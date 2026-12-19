@@ -1,0 +1,19 @@
+{
+    "id": "f188c3a2-bb34-42c7-8287-f57e374bfecf",
+    "post_id": "af726c42-25ab-4122-81ba-da87643eee8e",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Single benefit quickly system against customer people task who identify card.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-19T07:27:30.321322Z",
+    "updated_at": "2026-12-19T07:27:30.321324Z",
+    "is_liked": false,
+    "replies_count": 0
+}

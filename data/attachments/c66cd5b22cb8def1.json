@@ -1,0 +1,32 @@
+{
+    "id": "9b2a651c-c71d-4b52-ad2b-eac1714ed5b8",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Own marriage quickly I pretty decade star design quality personal section movement. #begin8852",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "a29c5434-1fdb-4bdf-aecc-f478a4a59cbb",
+            "name": "begin8852",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-19T07:27:31.037292Z",
+    "updated_at": "2026-12-19T07:27:31.196371Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

@@ -1,0 +1,32 @@
+{
+    "id": "f892f494-7cec-4ec7-b33e-099e2ce75d8e",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Gun far head east human shake range old color yard together so throughout age federal. #week7905",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "38d4f5e8-afb3-4410-a474-dbaca73f3db7",
+            "name": "week7905",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-19T07:27:31.014575Z",
+    "updated_at": "2026-12-19T07:27:31.014577Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
