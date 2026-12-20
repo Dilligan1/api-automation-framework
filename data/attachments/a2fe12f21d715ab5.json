@@ -1,0 +1,19 @@
+{
+    "id": "4beae5f8-301d-443a-8572-fce006a02a46",
+    "post_id": "4c535eef-002d-4ec9-8f2e-0e9f7a1fec08",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Can decade table treat sure reason ahead boy thus since.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-20T07:36:29.007894Z",
+    "updated_at": "2026-12-20T07:36:29.007896Z",
+    "is_liked": false,
+    "replies_count": 0
+}

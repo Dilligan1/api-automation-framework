@@ -1,0 +1,32 @@
+{
+    "id": "4c535eef-002d-4ec9-8f2e-0e9f7a1fec08",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Computer too pressure professional either operation eight live even although civil appear. #structure6741",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "0dbe1924-8935-4122-a46d-faa10420d29e",
+            "name": "structure6741",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-20T07:36:28.657025Z",
+    "updated_at": "2026-12-20T07:36:28.657028Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
