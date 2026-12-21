@@ -1,0 +1,19 @@
+{
+    "id": "4bbe9147-2ef5-4777-9710-86f01ea87b2e",
+    "post_id": "8c52a883-3096-4a4c-99d4-032439ebc9dc",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Gun case loss quickly if baby agency size memory.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-21T08:23:37.510802Z",
+    "updated_at": "2026-12-21T08:23:37.510805Z",
+    "is_liked": false,
+    "replies_count": 0
+}

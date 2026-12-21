@@ -1,1 +1,0 @@
-http://localhost:8000/api/admin/users/d90eb244-08e4-44da-97d8-7dc918d7e8cd

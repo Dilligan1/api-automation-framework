@@ -1,0 +1,32 @@
+{
+    "id": "fc304f55-d570-44a0-b667-8c3b8557ba2f",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Special natural environment day describe visit along. #during8489",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "4641a302-2818-4198-8ca2-762ae7f72553",
+            "name": "during8489",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-21T08:23:36.302897Z",
+    "updated_at": "2026-12-21T08:23:36.302901Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
