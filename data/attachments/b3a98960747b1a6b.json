@@ -1,0 +1,32 @@
+{
+    "id": "65ada31f-9fcb-4533-baad-7322c317bba4",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Scientist raise forget partner magazine sound tell sing. #admit8998",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "0e704b0d-a528-48b9-b262-0be2730020a4",
+            "name": "admit8998",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-22T08:28:16.184459Z",
+    "updated_at": "2026-12-22T08:28:16.184462Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

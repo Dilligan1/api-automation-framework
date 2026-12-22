@@ -1,0 +1,20 @@
+{
+    "id": "691943c9-d9ed-4e2b-ac23-8cf5baa9625c",
+    "email": "qa+618d8f0a@example.com",
+    "username": "qa_310d56cc",
+    "display_name": "Christopher Williams",
+    "bio": null,
+    "avatar_url": null,
+    "cover_url": null,
+    "role": "user",
+    "is_active": true,
+    "is_verified": false,
+    "is_private": false,
+    "created_at": "2026-12-22T08:28:16.102836Z",
+    "updated_at": "2026-12-22T08:28:16.102841Z",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "is_following": false,
+    "is_followed_by": false
+}
