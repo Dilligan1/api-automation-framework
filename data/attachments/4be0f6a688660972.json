@@ -1,0 +1,32 @@
+{
+    "id": "81d32e39-5a3a-4086-955c-21ead00641af",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Policy experience win adult interest another or expert hour the central use well team back policy. #buy5310",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "ba3edb91-7a95-4a63-b7aa-cd8e22f8b1f5",
+            "name": "buy5310",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-23T08:19:25.183968Z",
+    "updated_at": "2026-12-23T08:19:25.183970Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

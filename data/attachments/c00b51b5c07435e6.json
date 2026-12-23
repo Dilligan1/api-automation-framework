@@ -1,0 +1,32 @@
+{
+    "id": "6e460887-dc38-4ffd-8265-bf1e18d679d4",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Stay girl particularly seven them ahead more research quickly skill career factor all thus low. #community6318",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "aa852a9d-f68e-4886-bf0f-77886da97399",
+            "name": "community6318",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-23T08:19:25.759392Z",
+    "updated_at": "2026-12-23T08:19:25.759395Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

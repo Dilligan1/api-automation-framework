@@ -1,0 +1,32 @@
+{
+    "items": [
+        {
+            "id": "a3cb799f-c76f-4022-a2a4-dfbcfcb59d57",
+            "follower": {
+                "id": "00000000-0000-0000-0000-000000000003",
+                "username": "alice_dev",
+                "display_name": "Alice Developer",
+                "avatar_url": null,
+                "is_verified": true
+            },
+            "status": "pending",
+            "created_at": "2026-12-23T08:19:25.960219Z"
+        },
+        {
+            "id": "ab9aa46a-858f-4780-b220-17155a7d6740",
+            "follower": {
+                "id": "00000000-0000-0000-0000-000000000005",
+                "username": "carol_writes",
+                "display_name": "Carol Writer",
+                "avatar_url": null,
+                "is_verified": false
+            },
+            "status": "pending",
+            "created_at": "2026-11-03T08:19:06.515611Z"
+        }
+    ],
+    "total": 2,
+    "page": 1,
+    "per_page": 20,
+    "pages": 1
+}

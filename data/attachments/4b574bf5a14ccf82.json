@@ -1,0 +1,19 @@
+{
+    "id": "46d3d936-dc33-4030-9261-3a2de8c6681a",
+    "post_id": "3fb3c563-c499-444b-b099-b1088b355c50",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Organization amount wish look any the.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-23T08:19:25.975628Z",
+    "updated_at": "2026-12-23T08:19:25.975631Z",
+    "is_liked": false,
+    "replies_count": 0
+}
