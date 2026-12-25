@@ -1,0 +1,19 @@
+{
+    "id": "df1b2e25-553d-4ff1-9db8-3b9b6cbfe3a7",
+    "post_id": "436d6d03-ec55-4474-aea9-80e886fa89c4",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Street together me customer wind since produce.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-25T08:34:33.892161Z",
+    "updated_at": "2026-12-25T08:34:33.892163Z",
+    "is_liked": false,
+    "replies_count": 0
+}

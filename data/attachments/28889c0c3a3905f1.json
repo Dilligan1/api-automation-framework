@@ -1,0 +1,38 @@
+{
+    "items": [
+        {
+            "id": "fa840ae7-94ca-4dbd-8b1f-db10a9fda399",
+            "actor": {
+                "id": "00000000-0000-0000-0000-000000000003",
+                "username": "alice_dev",
+                "display_name": "Alice Developer",
+                "avatar_url": null,
+                "is_verified": true
+            },
+            "type": "comment",
+            "target_type": "post",
+            "target_id": "436d6d03-ec55-4474-aea9-80e886fa89c4",
+            "is_read": false,
+            "created_at": "2026-12-25T08:34:33.890401Z"
+        },
+        {
+            "id": "648b6cc2-2d9a-419b-89f8-72a81e3837df",
+            "actor": {
+                "id": "00000000-0000-0000-0000-000000000003",
+                "username": "alice_dev",
+                "display_name": "Alice Developer",
+                "avatar_url": null,
+                "is_verified": true
+            },
+            "type": "like",
+            "target_type": "post",
+            "target_id": "436d6d03-ec55-4474-aea9-80e886fa89c4",
+            "is_read": false,
+            "created_at": "2026-12-25T08:34:33.633993Z"
+        }
+    ],
+    "total": 2,
+    "page": 1,
+    "per_page": 20,
+    "pages": 1
+}

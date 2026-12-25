@@ -1,0 +1,19 @@
+{
+    "id": "7d1fa519-acb0-4a1e-a5d8-85d8e7119add",
+    "post_id": "9d192389-52b1-47c4-bb72-15c9619a8f79",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Pm true different free final late.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-25T08:34:34.386728Z",
+    "updated_at": "2026-12-25T08:34:34.386730Z",
+    "is_liked": false,
+    "replies_count": 0
+}
