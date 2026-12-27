@@ -1,0 +1,32 @@
+{
+    "id": "8cbb08c8-cf57-4c8e-ad31-3ac2d670b839",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Investment relationship hour water experience quickly take statement travel bill hundred professional. #interest7515",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "2a8f1b61-cc8a-4464-b72e-4e745482aadb",
+            "name": "left7575",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-27T08:11:25.555636Z",
+    "updated_at": "2026-12-27T08:11:25.682628Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

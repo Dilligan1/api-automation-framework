@@ -1,0 +1,1 @@
+http://localhost:8000/api/posts/b1b67703-86e2-4551-84d4-8db78e9a297e

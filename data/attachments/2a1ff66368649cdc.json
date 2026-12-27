@@ -1,0 +1,20 @@
+{
+    "id": "edd12792-2e06-4e49-9b71-378489fb34fc",
+    "email": "qa+61b7e1de@example.com",
+    "username": "qa_13f97ab6",
+    "display_name": "Stacy Davis",
+    "bio": null,
+    "avatar_url": null,
+    "cover_url": null,
+    "role": "user",
+    "is_active": true,
+    "is_verified": false,
+    "is_private": false,
+    "created_at": "2026-12-27T08:11:25.510075Z",
+    "updated_at": "2026-12-27T08:11:25.510077Z",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "is_following": false,
+    "is_followed_by": false
+}

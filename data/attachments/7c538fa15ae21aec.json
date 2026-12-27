@@ -1,0 +1,19 @@
+{
+    "id": "632726c0-5392-4278-8728-1404f6590ba9",
+    "post_id": "2f2dc78e-290b-4c1c-956c-1d2bb2004bcc",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Not quite four question up than.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-27T08:11:25.268097Z",
+    "updated_at": "2026-12-27T08:11:25.268099Z",
+    "is_liked": false,
+    "replies_count": 0
+}
