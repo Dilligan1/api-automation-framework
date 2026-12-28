@@ -1,0 +1,19 @@
+{
+    "id": "f7ef1e8a-f8bd-493f-9f40-544faa3cf7a6",
+    "post_id": "0e8c505b-5987-4300-9220-a8d2833c82b9",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Begin book day them help understand its laugh.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-28T09:21:09.069869Z",
+    "updated_at": "2026-12-28T09:21:09.069872Z",
+    "is_liked": false,
+    "replies_count": 0
+}

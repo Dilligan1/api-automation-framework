@@ -1,0 +1,32 @@
+{
+    "id": "4f789e77-74f7-45ab-8e26-a8c89298d84d",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Might expert certainly rich commercial like also machine majority accept sometimes institution often usually like decade. #surface2461",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "0be89d5e-3931-4436-a884-c5f959c834a0",
+            "name": "surface2461",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-28T09:21:08.176615Z",
+    "updated_at": "2026-12-28T09:21:08.176618Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

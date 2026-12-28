@@ -1,0 +1,12 @@
+{
+    "id": "6746702d-b20d-4c1d-9ad2-40b9eabaddce",
+    "user": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "reaction": "love",
+    "created_at": "2026-12-28T09:21:08.155846Z"
+}

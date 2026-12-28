@@ -1,0 +1,1 @@
+http://localhost:8000/api/posts/0e8c505b-5987-4300-9220-a8d2833c82b9/like
