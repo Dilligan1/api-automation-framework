@@ -1,0 +1,32 @@
+{
+    "id": "248c2992-da16-4986-b6d7-f7d94048db7d",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Chance herself something set speech fall onto trial quality walk. #fly6444",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "cb48fbc4-abbb-4276-abe2-9069ff92844a",
+            "name": "fly6444",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-29T09:05:35.954669Z",
+    "updated_at": "2026-12-29T09:05:35.954672Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

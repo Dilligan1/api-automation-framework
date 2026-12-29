@@ -1,0 +1,5 @@
+{
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDUiLCJleHAiOjE3OTg1MzY5MzUsInR5cGUiOiJhY2Nlc3MifQ.gycygYtAXzVx0tL6ZVyY3HXzv1aaiSLTOttx4onglXA",
+    "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDUiLCJleHAiOjE3OTkxMzk5MzUsInR5cGUiOiJyZWZyZXNoIn0.MFfD8cRR9V9TH0vycbXyTBjedt_Y9YEIBdRfhef8ADU",
+    "token_type": "bearer"
+}

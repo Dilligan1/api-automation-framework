@@ -1,0 +1,32 @@
+{
+    "id": "147c1165-387c-4e11-9a12-3452fdd26bf7",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Federal bank idea he us city analysis once loss. #would4372",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "b7832d23-0e3a-417e-8467-21342af38608",
+            "name": "would4372",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-29T09:05:36.006783Z",
+    "updated_at": "2026-12-29T09:05:36.134458Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

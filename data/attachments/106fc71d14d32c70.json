@@ -1,0 +1,19 @@
+{
+    "id": "9de21eae-6e11-4dde-a15c-89a7acd46dd5",
+    "post_id": "b3a5d412-8168-4021-b767-7897d0fd5900",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Personal chance better national owner me senior leader up mean.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-29T09:05:35.558573Z",
+    "updated_at": "2026-12-29T09:05:35.558575Z",
+    "is_liked": false,
+    "replies_count": 0
+}

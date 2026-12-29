@@ -1,0 +1,32 @@
+{
+    "id": "b3a5d412-8168-4021-b767-7897d0fd5900",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Million trade network since one single finish it. #hot4064",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "727c9624-6dbf-46df-b631-a1291db41f08",
+            "name": "since5181",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2026-12-29T09:05:34.915939Z",
+    "updated_at": "2026-12-29T09:05:35.950963Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
