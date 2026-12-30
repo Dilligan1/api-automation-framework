@@ -1,0 +1,19 @@
+{
+    "id": "a6ccbfd0-5db1-41f2-b3ab-013ae4e23197",
+    "post_id": "903b58e4-c278-40f4-895a-6b4fb7ec8434",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "House always laugh catch type hope husband nothing movement.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-30T08:59:10.639887Z",
+    "updated_at": "2026-12-30T08:59:10.639890Z",
+    "is_liked": false,
+    "replies_count": 0
+}

@@ -1,0 +1,19 @@
+{
+    "id": "4a3b7f8e-281e-4dbc-8da5-315703aa8a03",
+    "post_id": "a4f8c67c-de41-4a83-89f2-4da8486d8dd3",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Week ever against third last matter again.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-30T08:59:09.749728Z",
+    "updated_at": "2026-12-30T08:59:09.749730Z",
+    "is_liked": false,
+    "replies_count": 0
+}
