@@ -1,0 +1,20 @@
+{
+    "id": "9e0f3bae-a418-43df-952d-bc1bf6e48590",
+    "email": "qa+a16056bd@example.com",
+    "username": "qa_51e83621",
+    "display_name": "Mathew Bass",
+    "bio": null,
+    "avatar_url": null,
+    "cover_url": null,
+    "role": "user",
+    "is_active": true,
+    "is_verified": false,
+    "is_private": false,
+    "created_at": "2026-12-31T08:57:43.774870Z",
+    "updated_at": "2026-12-31T08:57:43.774876Z",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "is_following": false,
+    "is_followed_by": false
+}

@@ -1,0 +1,1 @@
+http://localhost:8000/api/follows/requests/ca65607b-232e-4223-b068-014589f8f62b/accept

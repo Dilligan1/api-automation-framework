@@ -1,0 +1,19 @@
+{
+    "id": "a85471d5-c38a-40a3-93f6-daae98a18b3b",
+    "post_id": "215e544d-a529-47b2-b42c-dcd8b50fb1fc",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Per your decade late service sign base face pull.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2026-12-31T08:57:43.793850Z",
+    "updated_at": "2026-12-31T08:57:43.793852Z",
+    "is_liked": false,
+    "replies_count": 0
+}
