@@ -1,0 +1,19 @@
+{
+    "id": "62f195d0-5ce4-4599-973e-704f752fd2a2",
+    "post_id": "32b16fa5-43a3-4576-9279-3bbad17ebbeb",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000003",
+        "username": "alice_dev",
+        "display_name": "Alice Developer",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Whatever song relationship stay public glass end little rich.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2027-01-01T09:18:42.314825Z",
+    "updated_at": "2027-01-01T09:18:42.314828Z",
+    "is_liked": false,
+    "replies_count": 0
+}

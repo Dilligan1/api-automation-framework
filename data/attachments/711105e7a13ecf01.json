@@ -1,0 +1,19 @@
+{
+    "id": "77be8298-213f-423b-b03a-d23ac36ff7d3",
+    "post_id": "be32fa60-e441-479b-a293-514fd26f73d6",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Employee operation than body power leave policy interesting.",
+    "parent_comment_id": null,
+    "is_deleted": false,
+    "likes_count": 0,
+    "created_at": "2027-01-01T09:18:43.030458Z",
+    "updated_at": "2027-01-01T09:18:43.030461Z",
+    "is_liked": false,
+    "replies_count": 0
+}

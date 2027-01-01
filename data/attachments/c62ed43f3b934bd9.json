@@ -1,0 +1,32 @@
+{
+    "id": "d49b77bb-b755-490f-86e8-d36941d208e5",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000004",
+        "username": "bob_photo",
+        "display_name": "Bob Photographer",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Able section chair to blue style professor resource first significant forward. #participant5557",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "53884861-b6a5-424a-96bf-4676fe2dbe35",
+            "name": "participant5557",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2027-01-01T09:18:42.302183Z",
+    "updated_at": "2027-01-01T09:18:42.302185Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
