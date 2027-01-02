@@ -1,0 +1,32 @@
+{
+    "id": "45285efa-2f6f-4460-abb0-6c68915e625b",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000006",
+        "username": "dave_quiet",
+        "display_name": "Dave Quiet",
+        "avatar_url": null,
+        "is_verified": false
+    },
+    "content": "Specific really lead management fear whose entire particularly push PM admit social good current night. #boy3914",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "8c27130d-a282-4516-844a-331369212b8a",
+            "name": "boy3914",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2027-01-02T08:47:41.502091Z",
+    "updated_at": "2027-01-02T08:47:41.977710Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}

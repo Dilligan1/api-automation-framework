@@ -1,0 +1,32 @@
+{
+    "id": "6a218a2a-3cb7-433d-9021-7c760531261d",
+    "author": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "username": "admin",
+        "display_name": "Admin",
+        "avatar_url": null,
+        "is_verified": true
+    },
+    "content": "Account every himself significant personal believe stock. #quality5478",
+    "image_url": null,
+    "is_pinned": false,
+    "is_deleted": false,
+    "parent_id": null,
+    "repost_type": null,
+    "visibility": "public",
+    "likes_count": 1,
+    "comments_count": 1,
+    "reposts_count": 0,
+    "hashtags": [
+        {
+            "id": "96e34929-299e-417d-977c-42f1a68b024d",
+            "name": "yet3009",
+            "posts_count": 1
+        }
+    ],
+    "created_at": "2027-01-02T08:47:41.505478Z",
+    "updated_at": "2027-01-02T08:47:42.243783Z",
+    "is_liked": false,
+    "is_bookmarked": false,
+    "user_reaction": null
+}
